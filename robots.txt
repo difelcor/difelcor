@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://difelcor.github.io/sitemap.xml
